@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run (F5)",
+      "type": "go",
+      "request": "launch",
+      "mode": "auto",
+      "program": "${workspaceFolder}/cmd/bouncing-squares",
+      "env": {
+        "PATH": "/home/vega/.local/go/bin:/home/vega/go/bin:/usr/local/go/bin:${env:PATH}"
+      }
+    }
+  ]
+}

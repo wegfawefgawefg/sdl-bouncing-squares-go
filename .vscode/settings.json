@@ -1,0 +1,11 @@
+{
+  // Repo-local Go configuration so VS Code + gopls can find the toolchain even if your shell PATH doesn't include it.
+  "go.goroot": "/home/vega/.local/go",
+  "go.gopath": "/home/vega/go",
+  "go.alternateTools": {
+    "dlv": "/home/vega/go/bin/dlv"
+  },
+  "go.toolsEnvVars": {
+    "PATH": "/home/vega/.local/go/bin:/home/vega/go/bin:/usr/local/go/bin:${env:PATH}"
+  }
+}
